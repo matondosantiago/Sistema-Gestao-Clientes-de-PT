@@ -1,0 +1,8 @@
+Unario:
+Tabela2.editarNovosItems("<nome>.tab", "Frase");
+
+Duplo:
+Tabela3_2.editarNovosItems("<nome1>.tab", "<nome2>.tab", "Frase1", "Frase2", "Adicionar ...");
+
+Trplo:
+Tabela3_3.editarNovosItems("<nome1>.tab", "<nome2>.tab", "<nome3>.tab", "Frase1", "Frase2", "Frase3", "Adicionar ...");
